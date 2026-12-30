@@ -1,4 +1,4 @@
-const API_BASE = 'https://p.mise.run.place/https://s3-storage.zdvsn3xs.workers.dev/ClassTools';
+const API_BASE = 'https://s3.mise.dpdns.org/ClassTools';
 const TOKEN =
   'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJidWNrZXQiOiJDbGFzc1Rvb2xzIn0.DhxqZY5bKdZIw_Bkw6Ls8MtaZga3BVH_f9BJHhAdhvY';
 
