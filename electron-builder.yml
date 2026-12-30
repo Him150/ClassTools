@@ -14,7 +14,7 @@ win:
   target: [nsis]
   publish:
     provider: generic
-    url: 'https://p.mise.run.place/https://class-tools-update.zdvsn3xs.workers.dev'
+    url: 'https://class-tools-update.mise.dpdns.org'
 nsis:
   oneClick: false
   perMachine: false
